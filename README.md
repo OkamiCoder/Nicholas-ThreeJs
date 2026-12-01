@@ -1,4 +1,4 @@
-# PYROMANIAC //Nicholas Randle — 3D Model Inspector
+# PYROMANIAC // Nicholas Randle — 3D Model Inspector
 
 A fully procedural Three.js character model viewer for **Nicholas Randle** from *Pyromaniac*, styled after the **PS2 / GoldSrc era** (dithered low-res textures, flat mid-poly shading, gritty flashlight-under-the-chin lighting). No external assets — every texture is generated procedurally in a canvas at runtime, so the app works 100% offline.
 
