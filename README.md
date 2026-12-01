@@ -12,7 +12,7 @@ A fully procedural Three.js character model viewer for **Nicholas Randle** from 
 - **Scene tree inspector** — click any joint group (head, torso, elbow, lighter…) to inspect it in isolation.
 - **Debug toggles** — wireframe mode, joint pivots, inspection light, texture canvas viewer.
 - **Adjustable fog** and animation speed sliders.
- 
+  
 ## Tech Stack
 
 - [Three.js](https://threejs.org/) — rendering
